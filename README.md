@@ -2,10 +2,10 @@
  What this does
 
 - Furhat attends user A
-- User A speaks in language A (typed mode or live mic mode)
+- User A speaks in language A 
 - Script translates to language B and Furhat speaks to user B
 - Furhat attends user B
-- User B replies in language B (typed mode or live mic mode)
+- User B replies in language B 
 - Script translates back to language A and Furhat speaks to user A
 
 This keeps the demo reliable and fast to run.
