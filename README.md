@@ -1,5 +1,14 @@
 # furhat-demo-multilang
+ What this does
 
+- Furhat attends user A
+- User A speaks in language A (typed mode or live mic mode)
+- Script translates to language B and Furhat speaks to user B
+- Furhat attends user B
+- User B replies in language B (typed mode or live mic mode)
+- Script translates back to language A and Furhat speaks to user A
+
+This keeps the demo reliable and fast to run.
 ## After you clone
 
 1. **Open a terminal in the project folder**
